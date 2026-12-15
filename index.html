@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 
@@ -25,6 +26,16 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+
+    /* EMOJI FONT SUPPORT */
+    font-family:
+        Arial,
+        Helvetica,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Noto Color Emoji",
+        "Android Emoji",
+        sans-serif;
 }
 
 html,
@@ -38,7 +49,14 @@ body {
     font-family:
         Arial,
         Helvetica,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Noto Color Emoji",
+        "Android Emoji",
         sans-serif;
+
+    /* EMOJI RENDERING */
+    font-variant-emoji: emoji;
 
     background:
         linear-gradient(
@@ -52,7 +70,6 @@ body {
 
     overflow-x: hidden;
 }
-
 
 /* =====================================================
    BACKGROUND
@@ -99,7 +116,6 @@ body::before {
     z-index: -1;
 }
 
-
 /* =====================================================
    APP
 ===================================================== */
@@ -118,7 +134,6 @@ body::before {
 
     padding: 20px 15px;
 }
-
 
 /* =====================================================
    CARD
@@ -182,7 +197,6 @@ body::before {
     overflow: hidden;
 }
 
-
 /* =====================================================
    INNER BORDER
 ===================================================== */
@@ -208,7 +222,6 @@ body::before {
 
     pointer-events: none;
 }
-
 
 /* =====================================================
    CORNERS
@@ -272,7 +285,6 @@ body::before {
     border-radius: 0 0 5px 0;
 }
 
-
 /* =====================================================
    PAGE
 ===================================================== */
@@ -327,7 +339,6 @@ body::before {
     }
 }
 
-
 /* =====================================================
    TITLE
 ===================================================== */
@@ -353,7 +364,6 @@ body::before {
             .35
         );
 }
-
 
 /* =====================================================
    SUBTITLE
@@ -385,7 +395,6 @@ body::before {
             .3
         );
 }
-
 
 /* =====================================================
    ENVELOPE
@@ -476,7 +485,6 @@ body::before {
     overflow: hidden;
 }
 
-
 /* =====================================================
    BUTTON
 ===================================================== */
@@ -538,7 +546,6 @@ body::before {
     transform:
         scale(.95);
 }
-
 
 /* =====================================================
    PAGE 2
@@ -622,7 +629,6 @@ body::before {
         contain;
 }
 
-
 /* =====================================================
    PAGE 3
 ===================================================== */
@@ -682,7 +688,6 @@ body::before {
     border-radius:
         20px;
 }
-
 
 /* =====================================================
    CHARACTER
@@ -752,7 +757,6 @@ body::before {
         contain;
 }
 
-
 /* =====================================================
    MESSAGE
 ===================================================== */
@@ -774,7 +778,6 @@ body::before {
     text-align:
         left;
 }
-
 
 /* =====================================================
    CURSOR
@@ -816,7 +819,6 @@ body::before {
     }
 }
 
-
 /* =====================================================
    CONTINUE
 ===================================================== */
@@ -852,7 +854,6 @@ body::before {
     cursor:
         pointer;
 }
-
 
 /* =====================================================
    APOLOGY
@@ -894,7 +895,6 @@ body::before {
     position:
         relative;
 }
-
 
 /* =====================================================
    CHARACTER FINAL
@@ -961,7 +961,6 @@ body::before {
         contain;
 }
 
-
 /* =====================================================
    APOLOGY TITLE
 ===================================================== */
@@ -981,7 +980,6 @@ body::before {
         9px;
 }
 
-
 /* =====================================================
    APOLOGY TEXT
 ===================================================== */
@@ -1000,7 +998,6 @@ body::before {
     margin-bottom:
         22px;
 }
-
 
 /* =====================================================
    BUTTON AREA
@@ -1026,7 +1023,6 @@ body::before {
     position:
         relative;
 }
-
 
 /* =====================================================
    MAAFIN BUTTON
@@ -1081,7 +1077,6 @@ body::before {
         ease;
 }
 
-
 /* =====================================================
    ENGGA BUTTON
 ===================================================== */
@@ -1116,7 +1111,6 @@ body::before {
     transition:
         .25s;
 }
-
 
 /* =====================================================
    SUCCESS
@@ -1238,7 +1232,6 @@ body::before {
     }
 }
 
-
 /* =====================================================
    FLOATING HEART
 ===================================================== */
@@ -1298,7 +1291,6 @@ body::before {
             0;
     }
 }
-
 
 /* =====================================================
    MUSIC CONTROL
@@ -1398,7 +1390,6 @@ body::before {
     }
 }
 
-
 /* =====================================================
    MOBILE
 ===================================================== */
@@ -1463,9 +1454,7 @@ body::before {
 
 </head>
 
-
 <body>
-
 
 <!-- =====================================================
      BACKGROUND MUSIC
@@ -1487,7 +1476,6 @@ body::before {
 
 </audio>
 
-
 <!-- =====================================================
      MUSIC CONTROL
 ===================================================== -->
@@ -1502,11 +1490,9 @@ body::before {
 
 </button>
 
-
 <div class="app">
 
     <div class="card">
-
 
         <!-- CORNERS -->
 
@@ -1514,7 +1500,6 @@ body::before {
         <div class="corner tr"></div>
         <div class="corner bl"></div>
         <div class="corner br"></div>
-
 
         <!-- =================================================
              PAGE 1
@@ -1524,18 +1509,15 @@ body::before {
             class="page active"
             id="page1">
 
-
             <h1 class="title">
 
                 Pesan buat Kamuu 💌
 
             </h1>
 
-
             <div
                 class="envelope-custom"
                 onclick="goToOpenEnvelope()">
-
 
                 <div
                     class="envelope-placeholder">
@@ -1548,7 +1530,6 @@ body::before {
 
             </div>
 
-
             <div class="subtitle">
 
                 Klik suratnya & baca
@@ -1556,7 +1537,6 @@ body::before {
                 sampai akhir yaa 🥺🤍
 
             </div>
-
 
             <button
                 class="open-btn"
@@ -1566,10 +1546,7 @@ body::before {
 
             </button>
 
-
         </section>
-
-
 
         <!-- =================================================
              PAGE 2
@@ -1579,17 +1556,14 @@ body::before {
             class="page"
             id="page2">
 
-
             <h1 class="title">
 
                 Buka Suratnya 💌
 
             </h1>
 
-
             <div
                 class="open-envelope-wrapper">
-
 
                 <div
                     class="open-envelope-placeholder">
@@ -1601,9 +1575,7 @@ body::before {
 
                 </div>
 
-
             </div>
-
 
             <div class="subtitle">
 
@@ -1613,7 +1585,6 @@ body::before {
 
             </div>
 
-
             <button
                 class="open-btn"
                 onclick="goToMessage()">
@@ -1622,10 +1593,7 @@ body::before {
 
             </button>
 
-
         </section>
-
-
 
         <!-- =================================================
              PAGE 3
@@ -1635,9 +1603,7 @@ body::before {
             class="page"
             id="page3">
 
-
             <div class="letter-card">
-
 
                 <!-- CHARACTER -->
 
@@ -1650,7 +1616,6 @@ body::before {
 
                 </div>
 
-
                 <!-- MESSAGE -->
 
                 <div
@@ -1658,7 +1623,6 @@ body::before {
                     id="message">
 
                 </div>
-
 
                 <button
                     class="continue-btn"
@@ -1669,13 +1633,9 @@ body::before {
 
                 </button>
 
-
             </div>
 
-
         </section>
-
-
 
         <!-- =================================================
              PAGE 4
@@ -1685,10 +1645,8 @@ body::before {
             class="page"
             id="page4">
 
-
             <div
                 class="apology-box">
-
 
                 <!-- CHARACTER -->
 
@@ -1701,14 +1659,12 @@ body::before {
 
                 </div>
 
-
                 <div
                     class="apology-title">
 
                     Aku minta maaf 🥺💗
 
                 </div>
-
 
                 <div
                     class="apology-text">
@@ -1722,9 +1678,7 @@ body::before {
 
                 </div>
 
-
                 <div class="buttons">
-
 
                     <!-- MAAFIN -->
 
@@ -1737,7 +1691,6 @@ body::before {
 
                     </button>
 
-
                     <!-- ENGGA -->
 
                     <button
@@ -1749,16 +1702,13 @@ body::before {
 
                     </button>
 
-
                 </div>
-
 
                 <!-- SUCCESS -->
 
                 <div
                     class="success"
                     id="success">
-
 
                     <div
                         class="final-character">
@@ -1769,13 +1719,11 @@ body::before {
 
                     </div>
 
-
                     <h2>
 
                         Makasihh 🥺
 
                     </h2>
-
 
                     <p>
 
@@ -1791,24 +1739,17 @@ body::before {
                         I love u more🤍❤️‍🩹
                     </p>
 
-
                 </div>
-
 
             </div>
 
-
         </section>
-
 
     </div>
 
 </div>
 
-
-
 <script>
-
 
 /* =====================================================
    PAGE FUNCTION
@@ -1826,7 +1767,6 @@ function showPage(number) {
 
         });
 
-
     document
         .getElementById(
             "page" + number
@@ -1836,7 +1776,6 @@ function showPage(number) {
         );
 
 }
-
 
 /* =====================================================
    MUSIC
@@ -1852,11 +1791,9 @@ const musicControl =
         "musicControl"
     );
 
-
 /* Volume */
 
 bgMusic.volume = 0.45;
-
 
 /* =====================================================
    PLAY MUSIC
@@ -1892,7 +1829,6 @@ function playMusic() {
 
 }
 
-
 /* =====================================================
    TOGGLE MUSIC
 ===================================================== */
@@ -1922,7 +1858,6 @@ function toggleMusic() {
 
 }
 
-
 /* =====================================================
    AUTOPLAY SAAT LOAD
 ===================================================== */
@@ -1935,7 +1870,6 @@ window.addEventListener(
 
     }
 );
-
 
 /* =====================================================
    FALLBACK AUTOPLAY
@@ -1970,7 +1904,6 @@ window.addEventListener(
     }
 );
 
-
 /* =====================================================
    PAGE 1 → PAGE 2
 ===================================================== */
@@ -1984,7 +1917,6 @@ function goToOpenEnvelope() {
     createHearts();
 
 }
-
 
 /* =====================================================
    PAGE 2 → PAGE 3
@@ -2002,7 +1934,6 @@ function goToMessage() {
 
 }
 
-
 /* =====================================================
    PAGE 3 → PAGE 4
 ===================================================== */
@@ -2016,7 +1947,6 @@ function goToApology() {
     createHearts();
 
 }
-
 
 /* =====================================================
    LONG MESSAGE
@@ -2036,13 +1966,11 @@ I'M REALLY SORRY, MY LOVE 🤍
 
 aku janji bakalan  berusaha lebih baik lagi kedepannya Dan engga ngulangin kesalahan yang samaa lagi, jadii, maafin akuu yaaa babyyy, akuuu sayaaaanggg kamuu selamanyaa ❤️‍🩹❤️‍🩹`;
 
-
 /* =====================================================
    TYPING EFFECT
 ===================================================== */
 
 let typingStarted = false;
-
 
 function startTyping() {
 
@@ -2054,24 +1982,19 @@ function startTyping() {
 
     }
 
-
     typingStarted = true;
-
 
     const message =
         document.getElementById(
             "message"
         );
 
-
     const continueBtn =
         document.getElementById(
             "continueBtn"
         );
 
-
     let index = 0;
-
 
     const cursor =
         document.createElement(
@@ -2081,22 +2004,18 @@ function startTyping() {
     cursor.className =
         "cursor";
 
-
     message.appendChild(
         cursor
     );
-
 
     const typing =
         setInterval(
             () => {
 
-
                 if (
                     index <
                     messageText.length
                 ) {
-
 
                     cursor.insertAdjacentText(
                         "beforebegin",
@@ -2105,31 +2024,24 @@ function startTyping() {
                         )
                     );
 
-
                     index++;
-
 
                 }
 
                 else {
 
-
                     clearInterval(
                         typing
                     );
 
-
                     cursor.remove();
-
 
                     continueBtn.style.display =
                         "block";
 
-
                     createHearts();
 
                 }
-
 
             },
             25
@@ -2137,38 +2049,30 @@ function startTyping() {
 
 }
 
-
 /* =====================================================
    BUTTON ENGGA
 ===================================================== */
 
 let yesScale = 1;
 
-
 function noButtonClicked() {
 
-
     yesScale += 0.35;
-
 
     const yesBtn =
         document.getElementById(
             "yesBtn"
         );
 
-
     yesBtn.style.transform =
         `scale(${yesScale})`;
 
-
     createHearts();
-
 
     const noBtn =
         document.getElementById(
             "noBtn"
         );
-
 
     noBtn.style.transform =
         `scale(
@@ -2180,7 +2084,6 @@ function noButtonClicked() {
                 ) * .15
             )}
         )`;
-
 
     if (
         yesScale >= 2.8
@@ -2196,22 +2099,18 @@ function noButtonClicked() {
 
 }
 
-
 /* =====================================================
    MAAFIN
 ===================================================== */
 
 function forgive() {
 
-
     const success =
         document.getElementById(
             "success"
         );
 
-
     yesScale += 0.25;
-
 
     document
         .getElementById(
@@ -2220,9 +2119,7 @@ function forgive() {
         .style.transform =
             `scale(${yesScale})`;
 
-
     createHearts();
-
 
     setTimeout(
         () => {
@@ -2231,9 +2128,7 @@ function forgive() {
                 "show"
             );
 
-
             createHearts();
-
 
             setTimeout(
                 createHearts,
@@ -2256,7 +2151,6 @@ function forgive() {
 
 }
 
-
 /* =====================================================
    FLOATING HEART
 ===================================================== */
@@ -2268,22 +2162,18 @@ function createHeart() {
             "div"
         );
 
-
     heart.className =
         "floating-heart";
-
 
     heart.innerHTML =
         Math.random() > .5
             ? "♡"
             : "♥";
 
-
     heart.style.left =
         Math.random() *
         100 +
         "vw";
-
 
     heart.style.fontSize =
         (
@@ -2293,7 +2183,6 @@ function createHeart() {
         ) +
         "px";
 
-
     heart.style.animationDuration =
         (
             4 +
@@ -2302,11 +2191,9 @@ function createHeart() {
         ) +
         "s";
 
-
     document.body.appendChild(
         heart
     );
-
 
     setTimeout(
         () => {
@@ -2318,7 +2205,6 @@ function createHeart() {
     );
 
 }
-
 
 function createHearts() {
 
@@ -2336,7 +2222,6 @@ function createHearts() {
     }
 
 }
-
 
 /* =====================================================
    PERIODIC HEART
@@ -2357,7 +2242,6 @@ setInterval(
     2500
 );
 
-
 /* =====================================================
    START
 ===================================================== */
@@ -2375,7 +2259,6 @@ window.addEventListener(
 );
 
 </script>
-
 
 </body>
 
